@@ -820,6 +820,7 @@ http://web.ukonline.co.uk/johnc/oak0855.zip
 http://www.bluesnews.com/files/patches/bots/oak0855.zip
 # oak082.zip
 http://www.nevapress.spb.ru/games/oak082.zip
+http://www.danbbs.dk/~clan_ra/files/oak082.zip
 
 # friktf-051901.zip
 http://groups.yahoo.com/group/friktf/files/friktf-051901.zip
