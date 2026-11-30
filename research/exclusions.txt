@@ -58,6 +58,7 @@ http://www.fileplanet.com/redir.asp?file=3780&archive=43&url=ftp://ftp.task.gda.
 http://www.fileplanet.com/redir.asp?file=3780&archive=45&url=ftp://ftp.iis.com.br/pub/mirror/Quake/partial_conversions/xrated/sexbot11.zip
 
 # req.txt (expected to be for Requiem)
+http://cd.textfiles.com/101bg3/PAGE2/BODYCNT/REQ.TXT
 https://archive.org/download/250-power-game-pack/250_Power_Game_Pack.iso/DEMO/BODYCONT/REQ.TXT
 https://archive.org/download/games-galaxy/Games_Galaxy.iso/GAMES/BODYCNT/REQ.TXT
 https://archive.org/download/silver-label-plus-best-of-game-classics-disk-1/Silver_Label_Plus_Best_of_Game_Classics_Disk1.iso/ACTION/RUN/REQ.TXT
