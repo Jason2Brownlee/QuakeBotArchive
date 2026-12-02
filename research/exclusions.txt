@@ -10,8 +10,12 @@ http://www.3ddownloads.com/doomworld/mods/doombot.txt
 
 # elim10.zip
 http://cd.textfiles.com/megarom/megarom1/DIRUTL/ELIM10.ZIP
+http://cd.textfiles.com/megarom/megarom2/UTILITY/DIR/ELIM10.ZIP
 http://cd.textfiles.com/megarom1/DIRUTL/ELIM10.ZIP
 http://cd.textfiles.com/megarom2/UTILITY/DIR/ELIM10.ZIP
+http://cd.textfiles.com/simtel/simtel9206/MSDOS/DIRUTL/ELIM10.ZIP
+http://cd.textfiles.com/simtel/simtel9211/msdos/dirutl/elim10.zip
+http://cd.textfiles.com/simtel/simtel9310/MSDOS/DIRUTL/ELIM10.ZIP
 http://cd.textfiles.com/simtel0692/MSDOS/DIRUTL/ELIM10.ZIP
 http://cd.textfiles.com/simtel20/MSDOS/DIRUTL/ELIM10.ZIP
 http://ftp.epix.net/pub/simtelnet/msdos/dirutl/elim10.zip
