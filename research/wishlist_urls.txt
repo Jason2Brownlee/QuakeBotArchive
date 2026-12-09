@@ -1258,6 +1258,7 @@ ftp://ftp.grayphics.com/pub/frigid/botblast/reaper08.sit.hqx
 http://www.clanjest.co.uk/dl/jestbot.zip
 
 # other bot files...
+https://www.quaddicted.com/qexpo/upload/61/waypack1.zip
 ftp://ftp.telefragged.com/pub/be/ents/OmiEdit01.zip
 http://203.32.12.18/project/placebot.zip
 http://204.50.28.112/qexpo/upload/61/waypack1.zip
