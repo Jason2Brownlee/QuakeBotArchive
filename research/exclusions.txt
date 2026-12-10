@@ -69,6 +69,7 @@ https://archive.org/download/games-galaxy/Games_Galaxy.iso/GAMES/BODYCNT/REQ.TXT
 https://archive.org/download/silver-label-plus-best-of-game-classics-disk-1/Silver_Label_Plus_Best_of_Game_Classics_Disk1.iso/ACTION/RUN/REQ.TXT
 https://archive.org/download/the-home-edutainment-collection-volume-4/The_Home_Edutainment_Collection_Volume_4.iso/BODYCNT/REQ.TXT
 https://archive.org/download/the-video-game-solution-cd-2.0/The_Video_Game_Solution_CD_2.0.iso/DEMOS/PRO1/REQ.TXT
+http://home.datacomm.ch/selects/req.txt
 
 # var20.zip
 http://cd.textfiles.com/smsharew2/GAMES2/VAR20.ZIP
