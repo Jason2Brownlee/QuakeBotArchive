@@ -7,6 +7,7 @@ http://crydee.sai.msu.ru/ftproot/pub/comp/os/os2/hobbes/multimedia/wave/wav/aban
 # doombot.txt
 http://tux.telefragged.com/doomworld/mods/doombot.txt
 http://www.3ddownloads.com/doomworld/mods/doombot.txt
+https://ftp.idtech.space/doomworld/mods/doombot.txt
 
 # elim10.zip
 http://cd.textfiles.com/megarom/megarom1/DIRUTL/ELIM10.ZIP
