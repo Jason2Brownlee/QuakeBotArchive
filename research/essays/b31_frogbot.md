@@ -1417,21 +1417,23 @@ It was announced on the popular quakeworld forum quakeworld.nu.
 
 ## Release Timeline
 
-* Frogbot Physics v0.00, frogphys00.zip, January 07 1998
-* Frogbot Physics v0.01, frogphys001.zip, January 09 1998
-* Frogbot v0.00, frogbot000.zip, March 09 1998
-* Frogbot v0.03, frogbot003.zip, March 22 1998
-* Frogbot v0.05, frogbot005.zip, March 29 1998
-* Frogbot v0.07, frogbot007.zip, May 08 1998
-* Frogbot v0.09, frogbot009.zip, May 18 1998
-* Frogbot v0.11a, frogbot011.zip, July 14 1998
-* Frogbot v0.11b, frogbot011b.zip, July 15 1998
-* Frogbot v0.12a, frogbot012a.zip, October 16 1998
-* Frogbot v0.12b, frogbot012b.zip, October 18 1998
-* Frogbot v0.12c, frogbot012c.zip, October 23 1998
-* Frogbot Demos, frogbot_demo.zip, January 09 1999
-* Frogbot Fix, frogfix1.zip, January 29 1999
-* Frogbot v0.13, frogbot013.zip, April 26 1999
+| Version | File | Release Date | Confidence in Date | Derivation of Date |
+|---|---|---|---|---|
+| Frogbot Physics v0.00 | frogphys00.zip | 1998-01-07 | High | Readme date (7 Jan 1998) matches the file timestamps in the archive. Bot Shop news announced it on 7 Jan 1998. |
+| Frogbot Physics v0.01 | frogphys001.zip | 1998-01-09 | Medium | No announcement found. The date is taken from the file timestamps (9 Jan 1998, with the PAK file at 8 Jan). The readme is unchanged from v0.00, so it can't help. The essay's diff shows a one-line change in botphys.qc. |
+| Frogbot v0.00 | frogbot000.zip | 1998-03-09 | Medium | Readme and file timestamps say 9 Mar 1998. Blues News and Inside3D announced it on 8 Mar. The essay suspects it was first distributed on the 8th, then re-uploaded on the 9th under the same filename with no version change. |
+| Frogbot v0.03 | frogbot003.zip | 1998-03-22 | Medium-High | Readme and file timestamps say 22 Mar 1998. Blues News, Redwood News and Inside3D announced it on 23 Mar, one day later. The 22nd is taken as the build date and the 23rd as the public announcement. |
+| Frogbot v0.05 | frogbot005.zip | 1998-03-29 | High | Readme date, file timestamps, and the Blues News and Inside3D announcements all agree on 29 Mar 1998. |
+| Frogbot v0.07 | frogbot007.zip | 1998-05-08 | Medium-High | Blues News announced it on 8 May 1998, and a readme snippet posted to Usenet also says 8 May. Metropolis posted its announcement on 9 May. The essay did not locate a copy of the release. |
+| Frogbot v0.09 | frogbot009.zip | 1998-05-18 | High | Readme date, file timestamps, the Blues News announcement and the Metropolis post all say 18 May 1998. |
+| Frogbot v0.11a | frogbot011.zip | 1998-07-14 | Low-Medium | Only evidence is a Blues News post on 14 Jul 1998, supported by the readme date in the next release. No copy has been located. The essay itself says the release is "uncertain". |
+| Frogbot v0.11b | frogbot011b.zip | 1998-07-15 | Medium | The readme says 14 Jul 1998, which probably carried over from v0.11. The newest files in the zip (readme, progs.dat, qwprogs.dat) are dated 15 Jul 1998. No independent announcement was found. |
+| Frogbot v0.12a | frogbot012a.zip (distributed as frogbot012.zip) | 1998-10-16 | Medium | Inside3D announced it on 16 Oct 1998. Metropolis and Blues News posted on 17 Oct. A readme snippet on Usenet says 17 Oct. No copy has been located. |
+| Frogbot v0.12b | frogbot012b.zip (distributed as frogbot012.zip) | 1998-10-18 | Medium-High | Metropolis announced a bug fix on 18 Oct 1998. The readme date and newest files say 19 Oct. Redwood News reported it on 21 Oct as "0.12b". |
+| Frogbot v0.12c | frogbot012c.zip (distributed as frogbot012.zip) | 1998-10-23 | High | The readme date, file timestamps and the Metropolis announcement all say 23 Oct 1998. |
+| Frogbot Demos | frogbot_demo.zip | 1999-01-09 | Medium-High | Metropolis announced the demos on 10 Jan 1999. The v0.13 readme states they are "dated 1/9/99". No copy has been located. |
+| Frog Fix | frogfix1.zip | 1999-01-29 | Medium | The fix.txt date and the file timestamp are both 29 Jan 1999. The FMODS site also lists the fix, but with no date. The essay says it believes Robert Field released it but has no hard evidence. |
+| Frogbot v0.13 (test) | frogbot013.zip | 1999-04-26 | High | Readme date and file timestamps say 26 Apr 1999. Blues News announced it on 27 Apr and Metropolis on 29 Apr. |
 
 
 ## References
