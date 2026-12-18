@@ -19,7 +19,7 @@ He was later hired by Epic Megagames to bring his advanced AI to Unreal which pu
 
 ## Reaper Bot v0.5
 
-The first public release of the reaper bot was reaprb05.zip.
+The first public release of the reaper bot was `reaprb05.zip`.
 
 The release was announced on BluesNews on October 3rd 1996.
 
@@ -170,15 +170,20 @@ A news post was shared on redwood news on October 6th, commenting that the v0.5 
 -- [http://redwood.gatsbyhouse.com/quake/1096.html](https://web.archive.org/web/19970327200948/http://redwood.gatsbyhouse.com/quake/1096.html) (archived March 27 1997)
 
 
-**Historical Links:**
+**Historical and modern links:**
 
 * ftp://ftp.canvasnet.com/quake/qc/bots/reaprb05.zip
 * ftp://ftp.cdrom.com/pub/idgames2/quakec/bots/reaprb05.zip
 * ftp://ftp.stomped.com/pub/quake/quakec/bots/reaprb05.zip
+* https://archive.org/download/dptoolclub-cdasc/CDASC_34_1996_d%C3%A9cembre.iso/VRAC/REAPRB05.ZIP
+* https://discmaster.textfiles.com/browse/46947/1996-122/REAPRB05.ZIP
+* https://discmaster.textfiles.com/browse/41682/TWILIGHT007.iso/various/quake/reaprb05.zip
+* https://discmaster.textfiles.com/browse/41682/TWILIGHT007.mdf/various/quake/reaprb05.zip
+* https://discmaster.textfiles.com/browse/10785/CDASC_34_1996_d%C3%A9cembre.iso/vrac/reaprb05.zip
 
 ## Reaper Bot v0.6
 
-The next version of the reaper bot was released as reaprb06.zip.
+The next version of the reaper bot was released as `reaprb06.zip`.
 
 The release was anticipated at QuakeC Headquarters (QHQ).
 
@@ -291,8 +296,9 @@ The changelog lists many improvements to the AI such as improved jumping, roamin
 The lack of a change log for the previous version and the presence of a changelog with this and all later versions further support that the version 0.5 release was the first public release of the bot.
 
 
-**Historical Links:**
+**Historical and modern inks:**
 
+* ftp://bluesnews.com/pub/quakec/bots/reaprb06.zip
 * ftp://ftp.dragonfire.net/users/c/chriscon/reaprb06.zip
 * ftp://ftp.stomped.com/pub/quake/quakec/bots/reaprb06.zip
 * http://redwood.gatsbyhouse.com/files/reaprb06.zip
@@ -300,11 +306,20 @@ The lack of a change log for the previous version and the presence of a changelo
 * http://web.ukonline.co.uk/jc.burton/reaprb06.zip
 * http://www.bluesnews.com/pub/quakec/bots/reaprb06.zip
 * http://www.quakehole.com/files/quakec/reaprb06.zip
-
+* https://archive.org/download/cd-gamer-march-1997-issue-41/CD_Gamer_March1997_Issue41.iso/SHWARE/REAPER/REAPRB06.ZIP
+* https://archive.org/download/cd-hot-shareware-17/CD_Hot_Shareware_17.iso/FICHEROS/VQUAKE/REAPRB06.ZIP
+* https://archive.org/download/ok-cd-gamer-marzo-1997/OK_CD_GAMER_Marzo_1997.iso/SHRWARE/REAPER/REAPRB06.ZIP
+* https://discmaster.textfiles.com/browse/19646/PCF_CD38.bin/quake/reaprb06.zip
+* https://discmaster.textfiles.com/browse/33407/OK_CD_GAMER_Marzo_1997.iso/shrware/reaper/reaprb06.zip
+* https://discmaster.textfiles.com/browse/33408/OK_CD_GAMER_4.iso/Niveles/QUAKE/REAPER/REAPRB06.ZIP
+* https://discmaster.textfiles.com/browse/23661/PCGAMER41.bin/shware/reaper/reaprb06.zip
+* https://discmaster.textfiles.com/browse/23662/PCGAMER42.bin/quake/reaper/reaprb06.zip
+* https://discmaster.textfiles.com/browse/16094/PCFORMAT5.iso/quake/reaprb06.zip
+* https://discmaster.textfiles.com/browse/32232/CD_Hot_Shareware_17.iso/ficheros/vquake/reaprb06.zip
 
 ## Reaper Bot v0.7
 
-The next version of the reaper bot was released as reaprb07.zip.
+The next version of the reaper bot was released as `reaprb07.zip`.
 
 The release of version 0.7 of the bot was anticipated one week in advance and promoted at QHQ.
 
@@ -470,24 +485,27 @@ In addition to bug fixes and describing the changes and added commands for multi
 
 -- B07chg.txt
 
-**Historical Locations:** (addon CDs)
 
-* Quake 'em
-	- /QUAKE/PROGRAMS/REAPRB07/
-* Toolkit For Quake 2nd Edition
-	- /QUAKEC/BOTS/REAPRB07.ZIP
-
-**Historical Links:**
+**Historical and modern links:**
 
 * ftp://bluesnews.com/pub/bots/reaprb07.zip
+* http://cd.textfiles.com/swextrav8/swextrav8-2/gamapog2/reaprb07.zip
 * http://redwood.gatsbyhouse.com/files/reaprb07.zip
 * http://redwood.stomped.com/files/reaprb07.zip
 * http://www.quakehole.com/files/quakec/reaprb07.zip
-
+* https://archive.org/download/Shareware_Extravaganza_8_Most_Significant_Bits/Shareware%20Extravaganza%208%20(Most%20Significant%20Bits)%20(Disc%202).iso/GAMAPOG2/REAPRB07.ZIP
+* https://archive.org/download/The_Arsenal_Files_Collection_8_Arsenal_Computer_1996/The%20Arsenal%20Files%20Collection%20%238%20(Arsenal%20Computer)%20(1996).ISO/G_QUAKE/REAPRB07.ZIP
+* https://archive.org/download/cd-hot-shareware-17/CD_Hot_Shareware_17.iso/FICHEROS/VQUAKE/REAPRB07.ZIP
+* https://archive.org/download/shareware-extravaganza-8/Shareware_Extravaganza_8_CD2.iso/GAMAPOG2/REAPRB07.ZIP
+* https://discmaster.textfiles.com/browse/223/The%20Arsenal%20Files%20Collection%20%238%20(Arsenal%20Computer)%20(1996).ISO/g_quake/reaprb07.zip
+* https://discmaster.textfiles.com/browse/2456/Shareware%20Extravaganza%208%20(Most%20Significant%20Bits)%20(Disc%202).iso/gamapog2/reaprb07.zip
+* https://discmaster.textfiles.com/browse/32316/CDW0697.iso/Quake/NIVELES/QLAB06.ZIP/QUAKELAB.A05/ARCHIVES/REAPRB07.ZIP
+* https://discmaster.textfiles.com/browse/32232/CD_Hot_Shareware_17.iso/ficheros/vquake/reaprb07.zip
+* https://quakediscs.com/cds/toolkit-for-quake-2nd-edition/
 
 ## Reaper Bot v0.75
 
-The next version of the reaper bot was released as reaprb75.zip.
+The next version of the reaper bot was released as `reaprb75.zip`.
 
 Steve engaged in discussions of the bot and expected futures on forums on QHQ. These forums have been lost, but we have reference from this from posts on Blues News.
 
@@ -589,19 +607,21 @@ interesting opponent.
 -- B75chg.txt
 
 
-**Historical Links:**
+**Historical and modern links:**
 
 * ftp://bluesnews.com/pub/bots/reaprb75.zip
 * ftp://ftp.pk.edu.pl/pub/games/id/quaketoys/mods/reaprb75.zip
+* http://cluster.fys.ku.dk/quake/reaprb75.zip
 * http://home.sol.no/hestokke/bots/reaprb75.zip
 * http://redwood.gatsbyhouse.com/quake/files/reaprb75.zip
 * http://redwood.stomped.com/files/reaprb75.zip
 * http://www.quakehole.com/files/quakec/reaprb75.zip
-
+* https://discmaster.textfiles.com/browse/32289/PC_REVIEW_63/PC_REVIEW_63.ISO/progs/reaprb75.zip
+* https://discmaster.textfiles.com/browse/23020/cdactioncoverdisc/bonus/qu&dn/quake.rar/PROGS/REAPRB75.ZIP
 
 ## Reaper Bot v0.8
 
-The next version of the reaper bot was released as reaprb80.zip.
+The next version of the reaper bot was released as `reaprb80.zip`.
 
 The release of version 0.8 was pre-announced by Kris Bowen on QHQ and shared second hand on BluesNews on November 12th 1996.
 
@@ -720,20 +740,28 @@ The skin specification provides instructions on how to create and add skins for 
 
 -- Skinspec.txt
 
-**Historical Links:**
+**Historical and modern links:**
 
 * ftp://bluesnews.com/pub/bots/reaprb80.zip
 * ftp://ftp.canvasnet.com/incoming/quake/reaprb80.zip
 * ftp://ftp.cdrom.com/pub/quake/quakec/bots/reaprb80.zip
+* http://cd.textfiles.com/thegreatunsorted/old_apps/dos_games/reaprb80.zip
 * http://easyweb.easynet.co.uk/~inferno/impulse1/files/quakec/reaprb80.zip
+* http://home.kpn.nl/lo2kf8/quake/REAPRB80.zip
 * http://redwood.gatsbyhouse.com/quake/files/reaprb80.zip
 * http://redwood.stomped.com/files/reaprb80.zip
 * http://www.cdrom.com/pub/quake/quakec/bots/reaprb80.zip
-
+* https://archive.org/download/pc-format-february-1997-disc-66/PC_Format_February1997_Disc66.iso/QUAKE/REAPRB80.ZIP
+* https://archive.org/download/pc-format-portugal-4/PC%20Format%20(Portugal)%204.iso/QUAKE/REAPRB80.ZIP
+* https://archive.org/download/pc-gamer-35-brasil-cd-expert/PC%20Gamer%2035%20-%20Brasil%20-%20CD%20EXPERT%20.ISO/Fish%20Revenge/REAPRB80.ZIP
+* https://discmaster.textfiles.com/browse/23018/cdactioncoverdisc/bonus/quake.rar/QSTUFF/C/BOTS/REAPRB80.ZIP
+* https://discmaster.textfiles.com/browse/16100/PC%20Format%20(Portugal)%204.iso/quake/reaprb80.zip
+* https://discmaster.textfiles.com/browse/7515/thegreatunsorted.tar/thegreatunsorted/old_apps/dos_games/reaprb80.zip
+* https://discmaster.textfiles.com/browse/42330/PC%20Gamer%2035%20-%20Brasil%20-%20CD%20EXPERT%20.ISO/Fish%20Revenge/REAPRB80.ZIP
 
 ## Reaper Bot v0.81
 
-The next and final version of the reaper bot was released as reaprb81.zip.
+The next and final version of the reaper bot was released as `reaprb81.zip`.
 
 This version of the reaper bot was announced on BluesNews on November 17th, one day after the previous release, suggesting it was a bug fix release.
 
@@ -807,159 +835,35 @@ Blues News made it the feature bot on their bot guide webpage, where it remains 
 
 -- [https://www.bluesnews.com/guide/bots.htm](https://web.archive.org/web/19980129073716/https://www.bluesnews.com/guide/bots.htm) (archived January 29 1998)
 
-**Historical Locations:** (addon CDs)
+**Historical and modern inks:**
 
-* PC Gamer The Extended Play Collection (Volume 1)
-	- /QUAKE/BOTS/REAPER/REAPRB81.ZIP
-* PC PowerPlay The Quake Bible CD
-	- /PROGRAMS/REAPRB81.ZIP
-* Quake Anthology and Chasm
-	- /ADDONS/FRONTEND/QFRONT/QF_TUT.ZIP/reaprb81.zip
-* PC Zone Complete Quake CD
-	- /Tc/Reaper/SETUP.EXE
-* Time of Reckoning
-	- /QUAKE/BOTS/RPBOT.ZIP
+Hundreds... just get it here:
 
-**Historical Links:**
-
-* ftp://bluesnews.com/pub/bots/reaprb81.zip
-* ftp://flinux.tu-graz.ac.at/pub/idsoftware2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.bluesnews.com/pub/bot/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/idgames2/quakec/bots/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/quake/bots/reaper/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/quake/planetquake/chopshop/patches/quake/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/quake/planetquake/quakeplace/patches/reaprb81.zip
-* ftp://ftp.cdrom.com/pub/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.cityline.ru/pub/quake/bots/reaprb81.zip
-* ftp://ftp.compulink.co.uk/pub/games/id/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.datacomm.ch/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.edu.sollentuna.se/pub/games/quake-stuff/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.ee.techpta.ac.za/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.epix.net/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.freesoftware.com/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.freesoftware.com/pub/quake/bots/reaper/reaprb81.zip
-* ftp://ftp.freesoftware.com/pub/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.freesoftware.com/pub/quake/quakec/bots/reaper/reaprb81.zipwww.celebritiesgalore.com
-* ftp://ftp.gamers.org/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.global.co.za/pub/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.hol.gr/games/idsoftware/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.iis.com.br/pub/Quake/reaprb81.zip
-* ftp://ftp.iis.com.br/pub/mirror/Quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.intercity.dk/pub/mirrors/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.lame.org/mirrors/quake_stuff/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.lib.siu.edu/pub/mirrors/idsoftware/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.livewire.com.au/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.organism.com/void/quakec/reaprb81.zip
-* ftp://ftp.pk.edu.pl/pub/games/id/quaketoys/mods/reaprb81.zip
-* ftp://ftp.planetquake.com/pub/academy/reaprb81.zip
-* ftp://ftp.powerup.com.au/pub/games/quake/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.sci.fi/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.sci.fi/quake/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.stomped.com/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.stomped.com/pub/quake/quakec/reaprb81.zip
-* ftp://ftp.stomped.com/pub/redwood/bots/reaprb81.zip
-* ftp://ftp.sunet.se/pub/pc/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.task.gda.pl/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.telepac.pt/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://ftp.torget.se/pub/games/quake/quakec/reaprb81.zip
-* ftp://ftp.torget.se/quake/bots/reaprb81.zip
-* ftp://ftp.torget.se/quake/quakec/reaprb81.zip
-* ftp://mirror.aarnet.edu.au/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* ftp://sunsite.doc.ic.ac.uk/packages/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://asp.planetquake.com/dl/dl.asp?ramshackle/reaprb81.zip
-* http://blub.simplenet.com/earth/files/quake/bots/reaprb81.zip
-* http://bluesnews.com/files/reaprb81.zip
-* http://dd.networx.net.au/cgi-bin/pftp.pl?/pub/bots/reaper/reaprb81.zip
-* http://files.gameaholic.com/cgi-sql/download.sql?file=/quakec/bots/reaper/reaprb81.zip
-* http://ftp.cdrom.com/pub/quake/planetquake/qca/reaprb81.zip
-* http://ftp.cdrom.com/pub/quake/quakec/reaper/reaprb81.zip
-* http://ftp.gamers.org/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://ftp.iis.com.br/pub/QUAKE/reaprb81.zip
-* http://ftp.iis.com.br/pub/quake/reaprb81.zip
-* http://ftp.sunet.se/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://ftp.sunet.se/idgames2/planetquake/renegade/reaprb81.zip
-* http://ftp.sunet.se/idgames2/planetquake/skillz/misc/reaprb81.zip
-* http://ftp.sunet.se/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://ftp.sunet.se/planetquake/chopshop/patches/quake/reaprb81.zip
-* http://ftp.sunet.se/planetquake/ramshackle/reaprb81.zip
-* http://ftp.sunet.se/planetquake/renegade/reaprb81.zip
-* http://ftp.sunet.se/planetquake/skillz/misc/reaprb81.zip
-* http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/chopshop/patches/quake/reaprb81.zip
-* http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/renegade/reaprb81.zip
-* http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/skillz/misc/reaprb81.zip
-* http://ftp.sunet.se/pub/pc/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://ftp.telepac.pt/pub/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://ftp.telepac.pt/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://home.goldmanins.com/Bolin/files/reaprb81.zip
-* http://home.sol.no/svsundbe/reaprb81.zip
-* http://idgames.gameaholic.com/cgi-sql/download.sql?file=/quakec/bots/reaper/reaprb81.zip
-* http://members.cox.net/randar/reaprb81.zip
-* http://perl.gamespot.com/perl/download?/action/quake/reaprb81.zip
-* http://quake.agora.dk/quake/mods/rbot/reaprb81.zip
-* http://quakedm.virtualave.net/acc/reaprb81.zip
-* http://quakemecca.simplenet.com/files/downloads/reaprb81.zip
-* http://redwood.gatsbyhouse.com/files/bots/reaprb81.zip
-* http://redwood.gatsbyhouse.com/quake/files/bots/reaprb81.zip
-* http://redwood.gatsbyhouse.com/quake/files/reaprb81.zip
-* http://redwood.stomped.com/files/bots/reaprb81.zip
-* http://redwood.stomped.com/files/reaprb81.zip
-* http://skillz.stomped.com/files/reaprb81.zip
-* http://src.doc.ic.ac.uk/Mirrors/ftp.freebsd.org/pub/planetquake/ramshackle/reaprb81.zip
-* http://src.doc.ic.ac.uk/Mirrors/ftp.freebsd.org/pub/planetquake/renegade/reaprb81.zip
-* http://src.doc.ic.ac.uk/public/Mirrors/ftp.cdrom.com/pub/planetquake/ramshackle/reaprb81.zip
-* http://src.doc.ic.ac.uk/public/Mirrors/ftp.cdrom.com/pub/planetquake/renegade/reaprb81.zip
-* http://src.doc.ic.ac.uk/public/computing/vendor/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://src.doc.ic.ac.uk/public/computing/vendor/idgames2/planetquake/renegade/reaprb81.zip
-* http://sunsite.doc.ic.ac.uk/Mirrors/ftp.cdrom.com/pub/quake/planetquake/ramshackle/reaprb81.zip
-* http://sunsite.doc.ic.ac.uk/Mirrors/ftp.cdrom.com/pub/quake/planetquake/renegade/reaprb81.zip
-* http://sunsite.org.uk/packages/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://sunsite.org.uk/packages/idgames2/planetquake/renegade/reaprb81.zip
-* http://web.ukonline.co.uk/Members/dr.stebbings/ZIPFILES/reaprb81.zip
-* http://web.ukonline.co.uk/Members/jc.burton/reaprb81.zip
-* http://web.ukonline.co.uk/dr.stebbings/ZIPFILES/reaprb81.zip
-* http://web.ukonline.co.uk/members/dr.stebbings/ZIPFILES/reaprb81.zip
-* http://web.ukonline.co.uk/members/dr.stebbings/zipfiles/reaprb81.zip
-* http://www.3ddownloads.com/ActiQuake/Mods/Reaper%20Bot/reaprb81.zip
-* http://www.bluesnews.com/files/files/reaprb81.zip
-* http://www.bluesnews.com/files/reaprb81.zip
-* http://www.btinternet.com/~scarylion/reaprb81.zip
-* http://www.cdrom.com/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://www.cdrom.com/pub/quake/bots/reaper/reaprb81.zip
-* http://www.cdrom.com/pub/quake/quakec/bots/reaper/reaprb81.zip
-* http://www.cdrom.com/pub/quake/quakec/bots/reaper/reaprb81.zipwww.celebritiesgalore.com
-* http://www.enter.net/~jalicea/reaprb81.zip
-* http://www.exarch.demon.co.uk/reaprb81.zip
-* http://www.foobar.co.uk/users/macnet/downloads/reaprb81.zip
-* http://www.foobar.co.uk/users/macnet/rpbot/downloads/reaprb81.zip
-* http://www.fortunecity.com/millenium/kirkwall/22/reaprb81.zip
-* http://www.fortunecity.com/underworld/carmageddon/411/reaprb81.zip
-* http://www.fortunecity.com/underworld/darkforces/68/reaprb81.zip
-* http://www.fortunecity.com/underworld/doom/411/reaprb81.zip
-* http://www.fortunecity.com/underworld/quake/318/reaprb81.zip
-* http://www.fortunecity.com/underworld/streetfighter/158/reaprb81.zip
-* http://www.gameaholic.com/deicide/download.cgi?/quakec/bots/reaper/reaprb81.zip
-* http://www.gamers.org/pub/games/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://www.gamers.org/pub/games/idgames2/planetquake/renegade/reaprb81.zip
-* http://www.gamers.org/pub/games/idgames2/planetquake/skillz/misc/reaprb81.zip
-* http://www.gamers.org/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://www.gamers.org/pub/idgames2/planetquake/ramshackle/reaprb81.zip
-* http://www.gamers.org/pub/idgames2/planetquake/renegade/reaprb81.zip
-* http://www.gamers.org/pub/idgames2/planetquake/skillz/misc/reaprb81.zip
-* http://www.gamers.org/pub/idgames2/quakec/bots/reaper/reaprb81.zip
-* http://www.gamers.org/pub/mirrors/ftp.planetquake.com/ramshackle/reaprb81.zip
-* http://www.gamers.org/pub/mirrors/ftp.planetquake.com/renegade/reaprb81.zip
-* http://www.gamespot.com/promos/demoad/index.html?ftp://download.gamespot.com/pub/action/quake/reaprb81.zip
-* http://www.globalsoft.com.au/cgi-bin/pftp.pl?/pub/bots/reaper/reaprb81.zip
-* http://www.iinet.net.au/~den/reaprb81.zip
-* http://www.imaxx.net/~dakota/capture/FILES/reaprb81.zip
-* http://www.mindspring.com/~win32ch/reaprb81.zip
-* http://www.ocrana.de/files/files/quakec/bots/reaprb81.zip
-* http://www.planetquake.com/skins/files/reaprb81.zip
-* http://www.quakehole.com/files/quakec/reaprb81.zip
-* http://www.time2quake.com/filez/quakec/bots/reaper/reaprb81.zip
-* http://www2.passagen.se/spel/quake/filer/reaprb81.zip
+* ...
+* https://www.gamers.org/pub/games/idgames2/planetquake/chopshop/patches/quake/reaprb81.zip
+* https://www.gamers.org/pub/games/idgames2/planetquake/ramshackle/reaprb81.zip
+* https://www.gamers.org/pub/games/idgames2/planetquake/renegade/reaprb81.zip
+* https://www.gamers.org/pub/games/idgames2/planetquake/sda/mineral/contests/reaprb81.zip
+* https://www.gamers.org/pub/games/idgames2/planetquake/skillz/misc/reaprb81.zip
+* https://www.gamers.org/pub/games/idgames2/quakec/bots/reaper/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/planetquake/chopshop/patches/quake/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/planetquake/ramshackle/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/planetquake/renegade/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/planetquake/sda/mineral/contests/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/planetquake/skillz/misc/reaprb81.zip
+* https://www.gamers.org/pub/games/quake/quakec/bots/reaper/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/planetquake/chopshop/patches/quake/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/planetquake/ramshackle/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/planetquake/renegade/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/planetquake/sda/mineral/contests/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/planetquake/skillz/misc/reaprb81.zip
+* https://www.gamers.org/pub/idgames2/quakec/bots/reaper/reaprb81.zip
+* https://www.gamers.org/pub/mirrors/ftp.planetquake.com/chopshop/patches/quake/reaprb81.zip
+* https://www.gamers.org/pub/mirrors/ftp.planetquake.com/ramshackle/reaprb81.zip
+* https://www.gamers.org/pub/mirrors/ftp.planetquake.com/renegade/reaprb81.zip
+* https://www.gamers.org/pub/mirrors/ftp.planetquake.com/sda/mineral/contests/reaprb81.zip
+* https://www.gamers.org/pub/mirrors/ftp.planetquake.com/skillz/misc/reaprb81.zip
+* https://www.maddes.net/temp/jason.brownlee/K1/QUAKEADD/ZIPS/ADDONS/BOTS/REAPER/REAPRB81.ZIP
 * https://www.quaddicted.com/files/idgames2/planetquake/chopshop/patches/quake/reaprb81.zip
 * https://www.quaddicted.com/files/idgames2/planetquake/ramshackle/reaprb81.zip
 * https://www.quaddicted.com/files/idgames2/planetquake/renegade/reaprb81.zip
