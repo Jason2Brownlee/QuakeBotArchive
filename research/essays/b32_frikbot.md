@@ -606,7 +606,7 @@ https://web.archive.org/web/20001211121500/http://www.inside3d.com/?show=May-200
 
 The readme lists the release date as May 16 2000.
 
-The oldest file timestamp in the zip is May 17, matching the news announcements for the release and is taken as the release date.
+The most recent file timestamp in the zip is May 17, matching the news announcements for the release and is taken as the release date.
 
 	Title    : FrikBot
 	Filename : frikbt09a.zip
@@ -905,22 +905,27 @@ The readme contains a changelog and lists the release as updating a modest featu
 
 ## Release Timeline
 
-* Frikbot v0.01, frikbt01.zip, ???
-* Frikbot v0.02, frikbt02.zip, ???
-* Frikbot v0.03, frikbt03.zip, ???
-* Frikbot v0.04, frikbt04.zip, May 23 1999
-* Frikbot v0.05, frikbt05.zip, June 09 1999
-* Frikbot v0.06, frikbt06.zip, June 26 1999
-* Frikbot v0.07, frikbt07.zip, July 28 1999
-* Frikbot v0.08, frikbt08.zip, September 19 1999
-* Frikbot v0.09 test, frik9tst.zip, November 12 1999
-* Frikbot v0.09, frikbt09.zip, February 22 2000
-* Frikbot v0.09b, frkbt09b.zip, May 17 2000
-* FBX demo, fbxdem.zip fbxrj2.zip, May 25 2001.
-* FBX v0.10.0, fbx.zip fbxextra.zip, July 27 2001
-* FBX v0.10.1, fbxa.zip, August 06 2001
-* FBX v0.10.2, fbxb.zip, November 22 2004
-* FBX v0.10.3, fbxc.zip, May 19 2006
+
+
+| Version | Archive file | Release date | Confidence | Evidence |
+|---|---|---|---|---|
+| 0.01 | frikbt01.zip | Unknown | None | Inferred from the sequential numbering and the later changelog. No copy or announcement found. |
+| 0.02 | frikbt02.zip | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
+| 0.03 | frikbt03.zip | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
+| 0.04 | frikbt04.zip | 23 May 1999 | High | Readme date (5-23-99) matches the file timestamps. |
+| 0.05 | frikbt05.zip | 9 Jun 1999 | Medium | Readme says 7 Jun, but the latest file timestamp is 9 Jun (bot.qc). I took the later date. |
+| 0.06 | frikbt06.zip | 26 Jun 1999 | High | Readme date matches the file timestamps. |
+| 0.07 | frikbt07.zip | 28 Jul 1999 | High | Readme date (7-28-99) matches the latest file timestamps. |
+| 0.08 | frikbt08.zip | 19 Sep 1999 | High | Readme date, the file timestamps, and the inside3d news post (Sunday, 19 Sep) agree. |
+| 0.09 test | frik9tst.zip | 12 Nov 1999 | Low | Only the progs.dat timestamp. It was a private beta, and there were probably other beta builds. |
+| 0.09 | frikbt09.zip | 22 Feb 2000 | High | Readme date, file timestamps, the mdqnet and inside3d posts (22 Feb), and BluesNews (23 Feb) agree. |
+| 0.09b | frkbt09b.zip (readme says frikbt09a.zip) | 16 or 17 May 2000 | Medium | Readme says 16 May, and inside3d's post of 17 May says "yesterday", which also points to the 16th. The mdqnet post and the qwprogs.dat timestamp are 17 May. This looks like a 16 May build announced on the 17th. |
+| FBX demo | fbxdem.zip | 25 May 2001 | Medium | File timestamps only. fbxrj2.zip is mentioned but not acquired. |
+| FBX 0.10.0 | fbx.zip, fbxextra.zip | 27 Jul 2001 | High | Readme date, file timestamps, and the Quake Expo 2001 news post (27 Jul) agree. The readme filename (frikbtx.zip) is wrong. |
+| FBXa 0.10.1 | fbxa.zip | 6 Aug 2001 | Medium | File timestamps only. The readme still says 27 Jul 2001 (stale). The 14 Dec 2001 archived homepage confirms the release existed. |
+| FBXb 0.10.2 | fbxb.zip | 22 Nov 2004 | High | inside3d news post (22 Nov 2004) and file timestamps (21 to 22 Nov). The readme is stale and still says fbxa/0.10.1/2001. |
+| FBXc 0.10.3 | fbxc.zip | 19 May 2006 | High | Readme.txt date and file timestamps. No announcement found. Readme.txt says "10.2" and readme.html says "0.10.2", so both are mislabeled. |
+
 
 
 
