@@ -20,7 +20,32 @@ Ryan worked in game development on Prey 2 and other games at Human Head Studios.
 
 -- [http://www.frikac.com/?page_id=28](https://web.archive.org/web/20170410174820/http://www.frikac.com/?page_id=28) (archived April 10 2017)
 
+## Homepages
 
+### Frikbot Homepages
+
+1. http://rds.simplenet.com/frika/ (circa 1999) (not archived)
+2. http://www.mdqnet.net/dept187 (circa 1999) (not archived)
+	1. closed: [http://www.mdqnet.net/dept187/frikbot.htm](https://web.archive.org/web/20000118183214/http://www.mdqnet.net/dept187/frikbot.htm) (circa 2000) (archived)
+	2. see: [http://www.mdqnet.net/](https://web.archive.org/web/20000226193121/http://www.mdqnet.net/) (archived)
+3. http://www.mdqnet.net/frikbot/ (circa 2000) (not archived)
+4. [http://www.botepidemic.com/frikbot](https://web.archive.org/web/20010806021413/http://www.botepidemic.com/frikbot/) (circa 2001)
+5. [http://www.inside3d.com/frikbot](https://web.archive.org/web/20000817070547/http://www.inside3d.com/frikbot/) (circa 2000-2006) (archived)
+6. [http://www.frikac.com/](https://web.archive.org/web/20170608013953/http://www.frikac.com/) (circa 2011-2020) (archived)
+
+## FrikaC Joined
+
+* [http://www.planetquake.com/5thd](https://web.archive.org/web/20010602102116/http://www.planetquake.com/5thd/) (circa 2000) (archived)
+
+### Related
+
+Frikbot Waypoint Depot (FRD)
+
+* [http://botepidemic.com/fwd](https://web.archive.org/web/20020401214821/http://www.botepidemic.com/fwd/) (circa 2001) (archived)
+
+Frikbot Resource Depot (FRD)
+
+* [http://qld.condemned.com/frd](https://web.archive.org/web/20041207131905/http://qld.condemned.com/frd/index.shtml) (circa 2002-2005) (archived)
 
 ## Frikbot v0.01
 
@@ -854,5 +879,5 @@ The readme contains a changelog and lists the release as updating a modest featu
 * [http://www.mdqnet.net/](https://web.archive.org/web/20000226193121/http://www.mdqnet.net/) (archived Feruary 26 2000)
 * [http://www.frikac.com/?page_id=28](https://web.archive.org/web/20170410174820/http://www.frikac.com/?page_id=28) (archived April 10 2017)
 * [Ryan Smith](https://www.linkedin.com/in/ryan-smith-65b36944/), LinkedIn.
-
+* [FrikaC Youtube](https://www.youtube.com/user/FrikaC)
 
