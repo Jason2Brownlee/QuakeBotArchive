@@ -1078,12 +1078,14 @@ At least 10 tutorials were written in the series.
 
 ## Release History
 
-* Reaper Bot v0.5, reaprb05.zip, October 03 1996.
-* Reaper Bot v0.6, reaprb06.zip, October 12 1996.
-* Reaper Bot v0.7, reaprb07.zip, October 24 1996.
-* Reaper Bot v0.75, reaprb75.zip, November 02 1996.
-* Reaper Bot v0.80, reaprb80.zip, November 16 1996.
-* Reaper Bot v0.81, reaprb81.zip, November 17 1996.
+| Version | File | Release Date | Confidence in Date | Derivation of Date |
+|---|---|---|---|---|
+| v0.5 | reaprb05.zip | 1996-10-03 | Medium | Announced on Blues News and Gnowknayme's Quake Page on 3 Oct 1996, with a link to the file on ftp.cdrom.com. The readme says 16 Sep 1996 and the file timestamps say 1 Sep 1996. Both are rejected as the public date: the readme date is most likely a private build, and the timestamps are unreliable. Redwood News reported crash bugs on 6 Oct. The readme says the build took about 3 weeks, so earlier private versions probably existed. |
+| v0.6 | reaprb06.zip | 1996-10-12 | High | The readme date (12 Oct 1996) matches the Excalibur's Rumbles news post of 12 Oct. Redwood News announced it on 13 Oct. A pre-release teaser was posted on Usenet on 9 Oct. The file timestamps (11 Sep and 5 Jun 1996) are unreliable. |
+| v0.7 | reaprb07.zip | 1996-10-24 | High | Announced on Blues News and Redwood News on 24 Oct 1996. The readme says 20 Oct, which is probably the planned date or the date the notes were prepared. The CD-ROM index dates the file 25 Oct, probably its upload time to cdrom.com. The file timestamps (Jun and Sep 1996) are unreliable. |
+| v0.75 | reaprb75.zip | 1996-11-02 | High | The readme date (2 Nov 1996) matches the Blues News and Redwood News announcements of 2 Nov. The file timestamps (Jun and Sep 1996) are unreliable. |
+| v0.80 | reaprb80.zip | 1996-11-16 | High | Announced on Blues News and Redwood News on 16 Nov 1996. The readme date is 15 Nov and the latest file timestamp is 15 Nov, so the files were prepared a day before release. |
+| v0.81 | reaprb81.zip | 1996-11-17 | Medium-High | Announced on Blues News and Redwood News on 17 Nov 1996 as a bug-fix release. The PROGS.DAT timestamp is 17 Nov. The readme and changelog are unchanged from v0.80. A cdrom.com mirror lists the file as 19 Nov, probably when it was filed into the /reaper/ directory. |
 
 
 
