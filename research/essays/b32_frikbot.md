@@ -117,6 +117,7 @@ Historical and modern locations:
 * http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt04.zip
 * http://qld.condemned.com/frd/files/frikhist/frikbt04.zip
 * http://www.mdqnet.net/ftp/frikbot/frikbt04.zip
+* https://dukeworld.com/telefragged/inside3d/frikbot/frikbt04.zip
 * https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt04.zip
 * https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt04.zip
 * https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt04.zip
@@ -275,7 +276,17 @@ Sometime between mid 1999 and 2000 Ryan began contributing news directly to the 
 
 ## Frikbot v0.06
 
-The next version of the Frikbot was 0.06 released as frikbt06.zip.
+The next version of the Frikbot was 0.06 released as `frikbt06.zip`.
+
+Historical and modern locations:
+
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt06.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt06.zip
+* http://www.mdqnet.net/ftp/frikbot/frikbt06.zip
+* https://dukeworld.com/telefragged/inside3d/frikbot/frikbt06.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt06.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt06.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt06.zip
 
 The release contained the same general assortment of files as the prior release, including source code, readme, compiled game code and PAK file.
 
@@ -321,7 +332,19 @@ The readme provides a list of changes from the previous version.
 
 ## Frikbot v0.07
 
-The next version of the bot was v0.07 released publicly as frikbt07.zip.
+The next version of the bot was v0.07 released publicly as `frikbt07.zip`.
+
+Historical and modern locations:
+
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt07.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt07.zip
+* http://tux.telefragged.com/file.pl?filename=frikbt07.zip&dir=telefragged/mdqnet/dept187/
+* http://www.mdqnet.net/cgi-bin/download.cgi?file=frikbt07.zip&dir=dept187/
+* http://www.mdqnet.net/ftp/frikbot/frikbt07.zip
+* https://dukeworld.com/telefragged/inside3d/frikbot/frikbt07.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt07.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt07.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt07.zip
 
 The release contained the same assortment of files as the previous release.
 
@@ -389,7 +412,20 @@ The readme lists a detailed changelog available as a finger from mdqnet.net, alt
 
 ## Frikbot v0.08
 
-The next version of the bot was v0.08 released as frikbt08.zip.
+The next version of the bot was v0.08 released as `frikbt08.zip`.
+
+Historical and modern locations:
+
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt08.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt08.zip
+* http://www.fileplanet.com/redir.asp?file=28045&archive=22361&url=ftp://ftp.telefragged.com/mdqnet/dept187/frikbt08.zip
+* http://www.inside3d.com/frikbot/download.shtml?file=frikbot/frikbt08.zip
+* http://www.mdqnet.net/ftp/frikbot/frikbt08.zip
+* http://www.planetquake.com/botarea51/main/main/download.asp?name=frikbt08.zip&referrer=main/qbot.asp?id=21
+* https://dukeworld.com/telefragged/inside3d/frikbot/frikbt08.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt08.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt08.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt08.zip
 
 This version of the bot was announced on inside3d.com, highlighting the bot as easy to integrate into other Quake mods.
 
@@ -450,6 +486,10 @@ Notable is the removal of the Norse movement code from Roscoe, likely allowing t
 
 Prior to the next version a beta test was released as frik9tst.zip.
 
+Historical and modern locations:
+
+* None
+
 This release was not made public, but was distributed to a select number of beta testers.
 
 A copy of this release was donated to the Quake Bot Archive.
@@ -468,6 +508,20 @@ This single file was had the timestamp of November 12 1999, two months after the
 ## Frikbot v0.09
 
 The next public version of the Frikbot was 0.09 released as `frikbt09.zip`.
+
+Historical and modern locations:
+
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt09.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt09.zip
+* http://tux.telefragged.com/file.pl?filename=frikbt09.zip&dir=telefragged/mdqnet/frikbot/
+* http://www.filefront.com/r.b/page__file_info/_filepath__/exp/q1/tools/frikbt09.zip/_clear__page%2Cfilepath/_output.html
+* http://www.fileplanet.com/redir.asp?file=37996&archive=22361&url=ftp://ftp.telefragged.com/mdqnet/frikbot/frikbt09.zip
+* http://www.mdqnet.net/frikbot/download.shtml?dir=frikbot&file=frikbt09.zip
+* http://www.mdqnet.net/ftp/frikbot/frikbt09.zip
+* https://dukeworld.com/telefragged/inside3d/frikbot/frikbt09.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt09.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt09.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt09.zip
 
 This release was announced on mdqnet.net by Ryan himself. At this point, he was a contributor to the news on this site.
 
@@ -565,7 +619,17 @@ The readme contains a changelog for this version. Major changes include support 
 
 ## Frikbot v0.09b
 
-The next version of the bot was v0.09b released as frkbt09b.zip.
+The next version of the bot was v0.09b released as `frkbt09b.zip`.
+
+Historical and modern locations:
+
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frkbt09b.zip
+* http://www.inside3d.com/frikbot/download.shtml?file=frikbot/frkbt09b.zip
+* http://www.mdqnet.net/ftp/frikbot/frkbt09b.zip
+* https://dukeworld.com/telefragged/inside3d/frikbot/frkbt09b.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frkbt09b.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frkbt09b.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frkbt09b.zip
 
 This has a slightly different filename naming convention from previous releases, e.g. "frikbtxx". The "b" suffix suggests a minor bug fix release and that 0.10 may be reserved for something larger.
 
@@ -630,13 +694,23 @@ The changelog does not give any specifics other than suggesting it is a bug fix 
 
 The next release of the bot was to be v0.10, called FrikbotX or FBX for short.
 
-	This release (nicknamed FrikBotX or simply FBX) represents several months of slow off and on work and is the 10th (or 12th - I'm not sure) and final release of the bot. FrikBot X, much like the infamous Frogbot relies heavily on hand-built waypoints for excellence in combat. It can however run without them, and it will attempt to create it's own waypoints as it plays. This is not recommended however.
+> This release (nicknamed FrikBotX or simply FBX) represents several months of slow off and on work and is the 10th (or 12th - I'm not sure) and final release of the bot. FrikBot X, much like the infamous Frogbot relies heavily on hand-built waypoints for excellence in combat. It can however run without them, and it will attempt to create it's own waypoints as it plays. This is not recommended however.
 
 -- gbx.zip/readme.html
 
-Pre-release demo files were released as fbxdem.zip and fbxrj2.zip.
+Pre-release demo files were released as `fbxdem.zip` and `fbxrj2.zip`.
 
-A copy of fbxdem.zip was acquired.
+Historical and modern locations (`fbxdem.zip`):
+
+* http://inside3d.com/frikbot/fbxdem.zip
+* http://www.inside3d.com/frikbot/fbxdem.zip
+
+Historical and modern locations (`fbxrj2.zip`):
+
+* http://inside3d.com/frikbot/fbxrj2.zip
+* http://www.inside3d.com/frikbot/fbxrj2.zip
+
+A copy of `fbxdem.zip` has been acquired, `fbxrj2.zip` has not.
 
 It contained a demo file (fbxdem.dem) and a readme file (fbxdemo.txt).
 
@@ -658,7 +732,18 @@ The readme comments that the demo shows the behavior of the updated version of t
 
 ## FrikbotX (FBX) v0.10.0
 
-The next version of the the bot, dubbed FBX was v0.10.0 released as fbx.zip.
+The next version of the the bot, dubbed FBX was v0.10.0 released as `fbx.zip` and `fbxextra.zip`.
+
+Historical and modern locations (`fbx.zip`):
+
+* http://204.50.28.112/qexpo/upload/11/fbx.zip
+
+Historical and modern locations (`fbxextra.zip`):
+
+* http://204.50.28.112/qexpo/upload/11/fbxextra.zip
+* http://204.50.28.112/qexpo/upload/11/fbxextra.zip%20
+* http://qexpo2001.quakedev.com/qexpo/upload/11/fbxextra.zip
+* https://www.quaddicted.com/qexpo/upload/11/fbxextra.zip
 
 It was released as part of the Quake Expo 2001 and announced on the expo news page.
 
@@ -748,7 +833,20 @@ This release provided waypoint information for the bot on the standard deathmatc
 
 ## FrikbotX (FBXa) v0.10.1
 
-The next version of the bot was 0.10.1 or FBXa, released as fbxa.zip.
+The next version of the bot was 0.10.1 or FBXa, released as `fbxa.zip`.
+
+Historical and modern locations:
+
+* http://jwjacademy.com/fbxa.zip
+* http://members.cox.net/randar/fbxa.zip
+* http://qld.condemned.com/frd/files/frikhist/fbxa.zip
+* http://wiki.quakesrc.org/files/fbxa.zip
+* http://www.fileplanet.com/dl/dl.asp?/planetquake/botarea51/bot/fbxa.zip
+* http://www.fileplanet.com/dl/dl.asp?/planetquake/gzone/fbxa.zip
+* http://www.ozdominion.com/electro/mirror/fbxa.zip
+* http://www.planetquake.com/botarea51/main/main/download.asp?name=fbxa.zip
+* http://www.quake3stuff.com/retroquake/files/bots/frikbot/fbxa.zip
+* http://www.randars.com/bots/fbxa.zip
 
 It was released as a tweaked version of the bot released as the Quake Expo 2001 and included the extra map waypoints that were previously released as separate download.
 
@@ -807,7 +905,13 @@ Like the FBX release, this release does not include a changelog.
 
 ## FrikbotX (FBXb) v0.10.2
 
-The next version of the Frikbot we will list as v0.10.2, to be sequential from the previous version. It is also known as FBXb and was released as fbxb.zip.
+The next version of the Frikbot we will list as v0.10.2, to be sequential from the previous version. It is also known as FBXb and was released as `fbxb.zip`.
+
+Historical and modern locations:
+
+* http://www.inside3d.com/frikbot/fbx/fbxb.zip
+* http://www.qexpo.com/frikac/fbxb.zip
+* https://s3.amazonaws.com/neogeographica-downloads/guides/deathmatch_with_bots/fbxb.zip
 
 The release was listed in a new update on the Frikbot homepage on inside3d.com, dated November 22 2004.
 
@@ -843,15 +947,16 @@ The readme HTML file does not appear to be updated from the previous release, li
 -- readme.html
 
 
-
-
-
-
 ## FrikbotX (FBXc) v0.10.3
 
-The next version of the bot we will call 0.10.3 ot be consistent with the prior versions.
+The next version of the bot we will call 0.10.3 to be consistent with the prior versions.
 
-It is also called FBXc and was released as fbxc.zip.
+It is also called FBXc and was released as `fbxc.zip`.
+
+Historical and modern locations:
+
+* http://quake.errorabove.com/QuakeC/Bots/fbxc.zip
+* https://www.quaddicted.com/files/mods/fbxc.zip
 
 No public announcement of the release can be located, although it may have been released in association with Quake Expo 2006 in some way.
 
@@ -905,26 +1010,24 @@ The readme contains a changelog and lists the release as updating a modest featu
 
 ## Release Timeline
 
-
-
 | Version | Archive file | Release date | Confidence | Evidence |
 |---|---|---|---|---|
-| 0.01 | frikbt01.zip | Unknown | None | Inferred from the sequential numbering and the later changelog. No copy or announcement found. |
-| 0.02 | frikbt02.zip | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
-| 0.03 | frikbt03.zip | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
-| 0.04 | frikbt04.zip | 23 May 1999 | High | Readme date (5-23-99) matches the file timestamps. |
-| 0.05 | frikbt05.zip | 9 Jun 1999 | Medium | Readme says 7 Jun, but the latest file timestamp is 9 Jun (bot.qc). I took the later date. |
-| 0.06 | frikbt06.zip | 26 Jun 1999 | High | Readme date matches the file timestamps. |
-| 0.07 | frikbt07.zip | 28 Jul 1999 | High | Readme date (7-28-99) matches the latest file timestamps. |
-| 0.08 | frikbt08.zip | 19 Sep 1999 | High | Readme date, the file timestamps, and the inside3d news post (Sunday, 19 Sep) agree. |
-| 0.09 test | frik9tst.zip | 12 Nov 1999 | Low | Only the progs.dat timestamp. It was a private beta, and there were probably other beta builds. |
-| 0.09 | frikbt09.zip | 22 Feb 2000 | High | Readme date, file timestamps, the mdqnet and inside3d posts (22 Feb), and BluesNews (23 Feb) agree. |
-| 0.09b | frkbt09b.zip (readme says frikbt09a.zip) | 16 or 17 May 2000 | Medium | Readme says 16 May, and inside3d's post of 17 May says "yesterday", which also points to the 16th. The mdqnet post and the qwprogs.dat timestamp are 17 May. This looks like a 16 May build announced on the 17th. |
-| FBX demo | fbxdem.zip | 25 May 2001 | Medium | File timestamps only. fbxrj2.zip is mentioned but not acquired. |
-| FBX 0.10.0 | fbx.zip, fbxextra.zip | 27 Jul 2001 | High | Readme date, file timestamps, and the Quake Expo 2001 news post (27 Jul) agree. The readme filename (frikbtx.zip) is wrong. |
-| FBXa 0.10.1 | fbxa.zip | 6 Aug 2001 | Medium | File timestamps only. The readme still says 27 Jul 2001 (stale). The 14 Dec 2001 archived homepage confirms the release existed. |
-| FBXb 0.10.2 | fbxb.zip | 22 Nov 2004 | High | inside3d news post (22 Nov 2004) and file timestamps (21 to 22 Nov). The readme is stale and still says fbxa/0.10.1/2001. |
-| FBXc 0.10.3 | fbxc.zip | 19 May 2006 | High | Readme.txt date and file timestamps. No announcement found. Readme.txt says "10.2" and readme.html says "0.10.2", so both are mislabeled. |
+| 0.01 | `frikbt01.zip` | Unknown | None | Inferred from the sequential numbering and the later changelog. No copy or announcement found. |
+| 0.02 | `frikbt02.zip` | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
+| 0.03 | `frikbt03.zip` | Unknown | None | Same as above. The 0.04 readme changelog describes it. |
+| 0.04 | `frikbt04.zip` | 23 May 1999 | High | Readme date (5-23-99) matches the file timestamps. |
+| 0.05 | `frikbt05.zip` | 9 Jun 1999 | Medium | Readme says 7 Jun, but the latest file timestamp is 9 Jun (bot.qc). I took the later date. |
+| 0.06 | `frikbt06.zip` | 26 Jun 1999 | High | Readme date matches the file timestamps. |
+| 0.07 | `frikbt07.zip` | 28 Jul 1999 | High | Readme date (7-28-99) matches the latest file timestamps. |
+| 0.08 | `frikbt08.zip` | 19 Sep 1999 | High | Readme date, the file timestamps, and the inside3d news post (Sunday, 19 Sep) agree. |
+| 0.09 test | `frik9tst.zip` | 12 Nov 1999 | Low | Only the progs.dat timestamp. It was a private beta, and there were probably other beta builds. |
+| 0.09 | `frikbt09.zip` | 22 Feb 2000 | High | Readme date, file timestamps, the mdqnet and inside3d posts (22 Feb), and BluesNews (23 Feb) agree. |
+| 0.09b | `frkbt09b.zip` (readme says `frikbt09a.zip`) | 16 or 17 May 2000 | Medium | Readme says 16 May, and inside3d's post of 17 May says "yesterday", which also points to the 16th. The mdqnet post and the qwprogs.dat timestamp are 17 May. This looks like a 16 May build announced on the 17th. |
+| FBX demo | `fbxdem.zip` | 25 May 2001 | Medium | File timestamps only. fbxrj2.zip is mentioned but not acquired. |
+| FBX 0.10.0 | `fbx.zip`, `fbxextra.zip` | 27 Jul 2001 | High | Readme date, file timestamps, and the Quake Expo 2001 news post (27 Jul) agree. The readme filename (`frikbtx.zip`) is wrong. |
+| FBXa 0.10.1 | `fbxa.zip` | 6 Aug 2001 | Medium | File timestamps only. The readme still says 27 Jul 2001 (stale). The 14 Dec 2001 archived homepage confirms the release existed. |
+| FBXb 0.10.2 | `fbxb.zip` | 22 Nov 2004 | High | inside3d news post (22 Nov 2004) and file timestamps (21 to 22 Nov). The readme is stale and still says fbxa/0.10.1/2001. |
+| FBXc 0.10.3 | `fbxc.zip` | 19 May 2006 | High | Readme.txt date and file timestamps. No announcement found. Readme.txt says "10.2" and readme.html says "0.10.2", so both are mislabeled. |
 
 
 
