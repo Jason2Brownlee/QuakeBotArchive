@@ -39,7 +39,7 @@ Ryan worked in game development on Prey 2 and other games at Human Head Studios.
 
 ### Related
 
-Frikbot Waypoint Depot (FRD)
+Frikbot Waypoint Depot (FWD)
 
 * [http://botepidemic.com/fwd](https://web.archive.org/web/20020401214821/http://www.botepidemic.com/fwd/) (circa 2001) (archived)
 
@@ -57,6 +57,7 @@ No public record of this release exists, so we cannot be sure it was made public
 
 We can strongly suspect the existence of this release given the sequential nature of subsequent releases and from the changelog in the readme file of later releases.
 
+For reference, there was a link on [http://qld.condemned.com/frd/frik_history.shtml](https://web.archive.org/web/20040305214641/http://qld.condemned.com/frd/frik_history.shtml) (archived) circa 2004 to `http://qld.condemned.com/frd/files/frikhist/frikbt01.zip`, but this looks like a typo for the file `frikqw01.zip`.
 
 
 ## Frikbot v0.02
