@@ -33,7 +33,7 @@ Ryan worked in game development on Prey 2 and other games at Human Head Studios.
 5. [http://www.inside3d.com/frikbot](https://web.archive.org/web/20000817070547/http://www.inside3d.com/frikbot/) (circa 2000-2006) (archived)
 6. [http://www.frikac.com/](https://web.archive.org/web/20170608013953/http://www.frikac.com/) (circa 2011-2020) (archived)
 
-## FrikaC Joined
+### FrikaC Joined
 
 * [http://www.planetquake.com/5thd](https://web.archive.org/web/20010602102116/http://www.planetquake.com/5thd/) (circa 2000) (archived)
 
@@ -426,15 +426,16 @@ It contained the compiled game code only.
 
 This single file was had the timestamp of November 12 1999, two months after the previous release and months before the next release. It is likely that there were many beta releases of the 0.09 version of the bot during this time.
 
+```text
  487808 12 Nov  1999 progs.dat
-
+```
 
 
 
 
 ## Frikbot v0.09
 
-The next public version of the Frikbot was 0.09 released as frikbt09.zip.
+The next public version of the Frikbot was 0.09 released as `frikbt09.zip`.
 
 This release was announced on mdqnet.net by Ryan himself. At this point, he was a contributor to the news on this site.
 
@@ -444,7 +445,11 @@ This release was announced on mdqnet.net by Ryan himself. At this point, he was 
 
 	Wow it's been quite a while since I released an update to the FrikBot, too long some might say. Well here it is, likely to be the final edition of FrikBot, Frikbot 0.09! For those of you who don't already know, the FrikBot is a bot designed for QuakeC mod authors, or fans of old mods, that can be easily incorporated into just about any project with only a handful of lines of code that need to be added or changed. FrikBot will turn 1 year old in under a month, and it sure has come a long way in this last year. Anyway, enough talk, go download the spanky new FrikBot on the FrikBot page.
 
--- [http://www.mdqnet.net/](https://web.archive.org/web/20000226193121/http://www.mdqnet.net/) (archived Feruary 26 2000)
+Links:
+
+* http://www.mdqnet.net/frikbot/
+
+-- [http://www.mdqnet.net/](https://web.archive.org/web/20000226193121/http://www.mdqnet.net/) (archived February 26 2000)
 
 This release was also announced on inside3d on the same day.
 
@@ -454,9 +459,27 @@ This release was also announced on inside3d on the same day.
 
 	FrikBot version 0.09 has just been released. The FrikBot is a QuakeC bot designed for mod authors or fans of older, no longer maintained Q1 modifications. It can easily be incorporated into just about any mod and you can have it up and playing in a few minutes. To demonstrate it's ability, there are a number of examples of the bot in such classics as Painkeep and Deathmatch Essentials on the homepage. The new version includes: new waypointing, more robust pathing, merged QuakeWorld and normal Quake code, and a truck load of bug fixes.
 
+Links:
+
+* http://www.mdqnet.net/frikbot/
+
 -- [http://www.inside3d.com/?show=February-2000](https://web.archive.org/web/20001211052900/http://www.inside3d.com/?show=February-2000) (archived December 11 2000)
 
-The release contained 7 source code files, a readme and upgrade instructions, as well as compiled game code for quake (progs.dat) and compiled game code for quake world (qwprogs.dat).
+Mentioned on BluesNews:
+
+	Quake FrikBot [Feb 23, 2000, 07:16 am ET] – Post a Comment\
+	Version 0.09 of the FrikBot for Quake is now available offering a "client simulator" for classic Quake, a bot that can play on almost any level or modification with no adjustments whatsoever.
+
+	The release contained 7 source code files, a readme and upgrade instructions, as well as compiled game code for quake (progs.dat) and compiled game code for quake world (qwprogs.dat).
+
+Links:
+
+* http://www.mdqnet.net/frikbot/
+
+-- https://www.bluesnews.com/s/10416/quake-frikbot
+
+
+
 
 ```
  287048 22 Feb  2000 qwprogs.dat
