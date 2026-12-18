@@ -124,19 +124,19 @@ Historical and modern locations:
 The release contains two files, a readme file (`readme.txt`) and a PAK file (`pak0.pak`).
 
 ```text
- 595262 23 May  1999 pak0.pak
-   4268 23 May  1999 readme.txt
+-rw-rw-r--  0 0      0      595262 23 May  1999 pak0.pak
+-rw-rw-r--  0 0      0        4268 23 May  1999 readme.txt
 ```
 
 The PAK file contains sounds, compiled game code (`progs.dat`), and source code for the bot (`src/bot.qc`, `src/bot_move.qc`, `src/bot_rank.qc`).
 
 ```text
-progs.dat
-sound/demon/dland2.wav
-sound/misc/h2ohit1.wav
-src/bot.qc
-src/bot_move.qc
-src/bot_rank.qc
+479528    progs.dat
+1146      sound/demon/dland2.wav
+1146      sound/misc/h2ohit1.wav
+21143     src/bot.qc
+82385     src/bot_move.qc
+9518      src/bot_rank.qc
 ```
 
 It is surprising that the source code was released in this way. The user would have to know that the source is in the PAK and use a specialty program to unpack the files before use.
@@ -195,61 +195,76 @@ The source code for the bot provides comments with upgrade instructions for mod 
 
 ## Frikbot v0.05
 
-The next version of the bot was 0.05 released publicly as frikbt05.zip.
+The next version of the bot was 0.05 released publicly as `frikbt05.zip`.
 
-This release included the PAK file (pak0.pak) and readme file (readme.txt) as with the prior release, although the compiled game code (progs.dat) and source code (.qc) are included in the base directory in this release.
+Historical and modern locations:
 
-```
-	  23342  9 Jun  1999 bot.qc
-	   4953  8 Jun  1999 readme.txt
-	 512960  8 Jun  1999 progs.dat
-	  10574  8 Jun  1999 bot_rank.qc
-	  82485  7 Jun  1999 bot_move.qc
-	   2432 23 May  1999 pak0.pak
-	   9140  6 Jul  1997 KC18DOC.TXT
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt05.zip
+* http://mdqnet.net/dept187/files/frikbt05.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt05.zip
+* http://www.mdqnet.net/ftp/frikbot/frikbt05.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt05.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt05.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt05.zip
+
+This release included the PAK file (`pak0.pak`) and readme file (`readme.txt`) as with the prior release, although the compiled game code (`progs.dat`) and source code (`.qc`) are included in the base directory in this release.
+
+```text
+-rw-rw-r--  0 0      0        2432 23 May  1999 pak0.pak
+-rw-rw-r--  0 0      0       82485  7 Jun  1999 bot_move.qc
+-rw-rw-r--  0 0      0       23342  9 Jun  1999 bot.qc
+-rw-rw-r--  0 0      0       10574  8 Jun  1999 bot_rank.qc
+-rw-rw-r--  0 0      0      512960  8 Jun  1999 progs.dat
+-rw-rw-r--  0 0      0        4953  8 Jun  1999 readme.txt
+-rw-rw-r--  0 0      0        9140  6 Jul  1997 KC18DOC.TXT
 ```
 
 The PAK file in this case only contains the two sound files.
 
-	sound/demon/dland2.wav
-	sound/misc/h2ohit1.wav
+```text
+1146      sound/demon/dland2.wav
+1146      sound/misc/h2ohit1.wav
+```
 
 The readme for the release lists the release date June 07 1999.  The latest file timestamp in the release is June 09, which is taken as the release date.
 
-	Title    : FrikBot
-	Filename : frikbt05.zip
-	Version  : 0.05
-	Date     : 6-7-99
-	Author   : Ryan "Frika C" Smith
+```text
+Title    : FrikBot
+Filename : frikbt05.zip
+Version  : 0.05
+Date     : 6-7-99
+Author   : Ryan "Frika C" Smith
+```
 
 -- readme.txt
 
-This release introduces the KasCam chase camera for the bot developed by Karel Suhajda aka "Kashua", and includes the readme file for the mod (KC18DOC.TXT).
+This release introduces the KasCam chase camera for the bot developed by Karel Suhajda aka "Kashua", and includes the readme file for the mod (`KC18DOC.TXT`).
 
 The changelog lists a number of bug fixes.
 
-
-	Changes since v0.04
-	-------------------
-	* Implementation of fisible(); a minor improvement over the id standard visible code.
-	* A bug where in very open levels, the bots would not switch targets upon death, fixed
-	* Impulse comands moved to a function inside bot.qc, to aid in future updates/changes
-	* Waypointing disabled in single player
-	* Bots use client connect again!
-	* Bots know how to play teamplay deathmatch. Set teamplay to nozero and enjoy!
-	* KasCam included in progs.dat
+```text
+Changes since v0.04
+-------------------
+* Implementation of fisible(); a minor improvement over the id standard visible code.
+* A bug where in very open levels, the bots would not switch targets upon death, fixed
+* Impulse comands moved to a function inside bot.qc, to aid in future updates/changes
+* Waypointing disabled in single player
+* Bots use client connect again!
+* Bots know how to play teamplay deathmatch. Set teamplay to nozero and enjoy!
+* KasCam included in progs.dat
+```
 
 -- readme.txt
 
 The author's homepage is now hosted as a subside on a popular gaming server.
 
-	Department 187 at http://www.mdqnet.net/dept187/
+> Department 187 at http://www.mdqnet.net/dept187/
 
 -- readme.txt
 
 The site was not captured by archive.org, other than a message six months later indicating that the site had closed down.
 
-	Department 187 has closed it's doors.
+> Department 187 has closed it's doors.
 
 -- [http://www.mdqnet.net/dept187/frikbot.htm](https://web.archive.org/web/20000118183214/http://www.mdqnet.net/dept187/frikbot.htm) (archived January 18 2000)
 
