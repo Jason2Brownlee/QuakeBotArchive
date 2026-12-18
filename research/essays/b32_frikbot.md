@@ -8,7 +8,7 @@ The goal of the project, as started by Ryan, is to provide a bot toolkit to allo
 
 This is a different goal from Omicron that aimed to provide an optimal opponent and from Frogbot that sought near perfect client emulation.
 
-	FrikBot fills a niche in the grand scheme of things, not as being the best bot to play, but as a toolkit for other coders to make use of in their own work. Because of this, my bot gets a lot of attention by two separate groups: people who love to play old, dead mods where the addition of bots would have made a world of difference, and secondly by authors making totally new mods. My fans usually come from one group or the other.
+> FrikBot fills a niche in the grand scheme of things, not as being the best bot to play, but as a toolkit for other coders to make use of in their own work. Because of this, my bot gets a lot of attention by two separate groups: people who love to play old, dead mods where the addition of bots would have made a world of difference, and secondly by authors making totally new mods. My fans usually come from one group or the other.
 
 -- [http://www.inside3d.com/?show=November-1999](https://web.archive.org/web/20001211145700/http://www.inside3d.com/?show=November-1999) (archived December 11 2000)
 
@@ -16,7 +16,7 @@ Given the goal of the bot, it was used widely and incorporated into a vast numbe
 
 Ryan worked in game development on Prey 2 and other games at Human Head Studios.
 
-	I've had the pleasure of writing a large portion of the AI systems for Prey 2 and other titles at Human Head Studios.
+> I've had the pleasure of writing a large portion of the AI systems for Prey 2 and other titles at Human Head Studios.
 
 -- [http://www.frikac.com/?page_id=28](https://web.archive.org/web/20170410174820/http://www.frikac.com/?page_id=28) (archived April 10 2017)
 
@@ -51,7 +51,7 @@ Frikbot Resource Depot (FRD)
 
 The first version of the Frikbot was v0.01.
 
-It was probably released publicly and distributed with the filename frikbt01.zip.
+It was probably released publicly and distributed with the filename `frikbt01.zip`.
 
 No public record of this release exists, so we cannot be sure it was made public or remained private.
 
@@ -64,16 +64,18 @@ For reference, there was a link on [http://qld.condemned.com/frd/frik_history.sh
 
 The next version of the Frikbot was v0.02.
 
-It was probably released publicly and distributed with the filename frikbt02.zip.
+It was probably released publicly and distributed with the filename `frikbt02.zip`.
 
 We know about this release given the changelog included later release that lists the changes in this version of the prior v0.01 version.
 
-	Changes since v0.01
-	-------------------
-	* Bot's Water Jumping now works.
-	* Bug where any weapon fired using self.v_angle would fire at the wrong pitch
-	* Error in the comment telling you how to install fixed
-	* General improvements in the comment.
+```text
+Changes since v0.01
+-------------------
+* Bot's Water Jumping now works.
+* Bug where any weapon fired using self.v_angle would fire at the wrong pitch
+* Error in the comment telling you how to install fixed
+* General improvements in the comment.
+```
 
 -- frikbt04.zip/readme.txt
 
@@ -85,19 +87,20 @@ A copy of this release has not been located and we cannot be entirely sure it wa
 
 The next version of the Frikbot was v0.03.
 
-It was probably released publicly and distributed with the filename frikbt03.zip.
+It was probably released publicly and distributed with the filename `frikbt03.zip`.
 
 We know about this release given the changelog included later release that lists the changes in this version of the prior v0.02 version.
 
-
-	Changes since v0.02
-	-------------------
-	* Bot's Water Jumping really works now!
-	* Improved roaming
-	* Different chat messages and bot names
-	* Improved comments throughout the code
-	* KickABot(); implemented to remove bots from the server
-	* Numerous bug fixes
+```text
+Changes since v0.02
+-------------------
+* Bot's Water Jumping really works now!
+* Improved roaming
+* Different chat messages and bot names
+* Improved comments throughout the code
+* KickABot(); implemented to remove bots from the server
+* Numerous bug fixes
+```
 
 -- frikbt04.zip/readme.txt
 
@@ -107,35 +110,46 @@ A copy of this release has not been located and we cannot be entirely sure it wa
 
 ## Frikbot v0.04
 
-The next version of the Frikbot was 0.04 released publicly as frikbt04.zip.
+The next version of the Frikbot was 0.04 released publicly as `frikbt04.zip`.
 
-The release, and many subsequent releases can be found in modern mirrors of ftp.telefragged.com, such as on Quaddicted and [Dukeworld](https://dukeworld.com/telefragged/inside3d/frikbot/).
+Historical and modern locations:
 
-The release contains two files, a readme file (readme.txt) and a PAK file (pak0.pak).
+* http://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt04.zip
+* http://qld.condemned.com/frd/files/frikhist/frikbt04.zip
+* http://www.mdqnet.net/ftp/frikbot/frikbt04.zip
+* https://ftp.idtech.space/telefragged/inside3d/frikbot/frikbt04.zip
+* https://ftpmirror.infania.net/pub/telefragged/inside3d/frikbot/frikbt04.zip
+* https://www.quaddicted.com/files/mirrors/ftp.telefragged.com/inside3d/frikbot/frikbt04.zip
 
-```
+The release contains two files, a readme file (`readme.txt`) and a PAK file (`pak0.pak`).
+
+```text
  595262 23 May  1999 pak0.pak
    4268 23 May  1999 readme.txt
 ```
 
-The PAK file contains sounds, compiled game code (progs.dat), and source code for the bot (src/bot.qc, src/bot_move.qc, src/bot_rank.qc).
+The PAK file contains sounds, compiled game code (`progs.dat`), and source code for the bot (`src/bot.qc`, `src/bot_move.qc`, `src/bot_rank.qc`).
 
-	progs.dat
-	sound/demon/dland2.wav
-	sound/misc/h2ohit1.wav
-	src/bot.qc
-	src/bot_move.qc
-	src/bot_rank.qc
+```text
+progs.dat
+sound/demon/dland2.wav
+sound/misc/h2ohit1.wav
+src/bot.qc
+src/bot_move.qc
+src/bot_rank.qc
+```
 
 It is surprising that the source code was released in this way. The user would have to know that the source is in the PAK and use a specialty program to unpack the files before use.
 
 The readme file lists the release date as May 23 1999. This matches the timestamps of files in the zip file.
 
-	Title    : FrikBot
-	Filename : frikbt04.zip
-	Version  : 0.04
-	Date     : 5-23-99
-	Author   : Ryan "Frika C" Smith
+```text
+Title    : FrikBot
+Filename : frikbt04.zip
+Version  : 0.04
+Date     : 5-23-99
+Author   : Ryan "Frika C" Smith
+```
 
 -- readme.txt
 
@@ -149,20 +163,22 @@ This website was not captured by archive.org, so we don't know how the bot was a
 
 The bot is described in the readme as "active like a player" as much as possible. This is achieved by implementing the bot by calling the same QuakeC functions used to control the player.
 
-	This bot takes a unique approach. Unlike all other bots I've seen, FrikBot actually pretends to be a player. When he fires his weapon, it's the same function that the player uses. It is all done through his button flags. In other words, the bot fakes all client functions, he looks like a Quake client not only to the people in the game, but also to the Quake C. So why did I make him fake client behavior? Well with him using  all the player code, he automatically works with hundreds of mods with a few short lines of code added or changed. This bot will play by the game rules of nearly every mod out there. (though he doesn't always know the rules however)
+> This bot takes a unique approach. Unlike all other bots I've seen, FrikBot actually pretends to be a player. When he fires his weapon, it's the same function that the player uses. It is all done through his button flags. In other words, the bot fakes all client functions, he looks like a Quake client not only to the people in the game, but also to the Quake C. So why did I make him fake client behavior? Well with him using  all the player code, he automatically works with hundreds of mods with a few short lines of code added or changed. This bot will play by the game rules of nearly every mod out there. (though he doesn't always know the rules however)
 
 -- readme.txt
 
 The readme list a changelog for this release compared to the prior v0.0e version, listing a number of bug fixes.
 
-	Changes since v0.03
-	-------------------
-	* Bot targeting moved to a priority system
-	* Bots now fight in a variety of fight styles (circle strafe, hold distance)
-	* Bots have a delayed sight time
-	* Bug involving clients being added/removed after a bot has spawned fixed
-	* Bots select weapons via impulses, chance of discharge in water lowered
-	* Copyright permissions, new readme format.
+```text
+Changes since v0.03
+-------------------
+* Bot targeting moved to a priority system
+* Bots now fight in a variety of fight styles (circle strafe, hold distance)
+* Bots have a delayed sight time
+* Bug involving clients being added/removed after a bot has spawned fixed
+* Bots select weapons via impulses, chance of discharge in water lowered
+* Copyright permissions, new readme format.
+```
 
 -- readme.txt
 
@@ -170,7 +186,7 @@ It is clear from this point that the bot was intended to be used by other mod au
 
 The source code for the bot provides comments with upgrade instructions for mod developers.
 
-	To upgrade a mod using FrikBot 0.01, 0.02 or 0.03, simply replace all bot*.qc files with the ones provided and recompile
+> To upgrade a mod using FrikBot 0.01, 0.02 or 0.03, simply replace all bot*.qc files with the ones provided and recompile
 
 -- pak0.pak/src/bot.qc
 
